@@ -1,10 +1,12 @@
 {
-  "checked_at": "2026-11-30T14:56:41+08:00",
+  "checked_at": "2026-12-01T09:24:25+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "a3baf9aca4ec33330b75198cb215d970bea82d93d1fada1b551d87acbce3d0b6",
+  "hash": "15a8c5cdd90c3037247b3b5d8e33e91cb2ba7f7fbfca68f507a74e89d426a4fc",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Senior-AI-Solutions-Architect/84402",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84438",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84438"
   ],
@@ -90,6 +92,8 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84342": "2026-11-26",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84342": "2026-11-26",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84438": "2026-11-27",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84438": "2026-11-27"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84438": "2026-11-27",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Senior-AI-Solutions-Architect/84402": "2026-12-01",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402": "2026-12-01"
   }
 }
