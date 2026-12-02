@@ -1,14 +1,12 @@
 {
-  "checked_at": "2026-12-01T09:24:25+08:00",
+  "checked_at": "2026-12-02T07:40:15+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "15a8c5cdd90c3037247b3b5d8e33e91cb2ba7f7fbfca68f507a74e89d426a4fc",
+  "hash": "37306a6f699962a7dfaf361c54182c1e24eb5dbf6b0f20a1514c20b14ea1949d",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Senior-AI-Solutions-Architect/84402",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84438",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84438"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",

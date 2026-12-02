@@ -1,9 +1,11 @@
 {
-  "checked_at": "2026-12-01T09:24:25+08:00",
+  "checked_at": "2026-12-02T07:40:15+08:00",
   "final_url": "https://careers.fedex.com/jobs?search=Finance&location=Wuhan%2C%20Hubei%2C%20China",
   "title": "Search Jobs | FedEx Careers",
-  "hash": "ac79b50b7650ad2ef20c23ed0b38ca3001ff9129da5537f0d381a7ed021d9d09",
-  "candidate_urls": [],
+  "hash": "fdee624c799b7e839bce1b8c9da187e074f772a177fca2d7f8016d6af186f30e",
+  "candidate_urls": [
+    "https://careers.fedex.com/intern-business-summer-2027-newark-ca/job/P25-400954-1"
+  ],
   "first_seen_by_url": {
     "https://careers.fedex.com/quality-audit-lead-analyst/job/85A48053DEBBED549A77B2027BF0E6D4": "2026-10-06",
     "https://careers.fedex.com/sales-intern-summer-2027-seattle-wa/job/P25-384381-1": "2026-10-08",
@@ -18,6 +20,7 @@
     "https://careers.fedex.com/human-resources-intern-general-summer-2027/job/P25-390452-3": "2026-10-24",
     "https://careers.fedex.com/intern-data-science-intern-summer-2027/job/P25-394371-1": "2026-11-06",
     "https://careers.fedex.com/global-security-intern-analytics-summer-2027-memphis-tn/job/P25-394148-1": "2026-11-06",
-    "https://careers.fedex.com/global-security-intern-analytics-summer-2027-memphis-tn/job/P25-394153-1": "2026-11-06"
+    "https://careers.fedex.com/global-security-intern-analytics-summer-2027-memphis-tn/job/P25-394153-1": "2026-11-06",
+    "https://careers.fedex.com/intern-business-summer-2027-newark-ca/job/P25-400954-1": "2026-12-02"
   }
 }
