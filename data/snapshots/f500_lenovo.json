@@ -1,12 +1,15 @@
 {
-  "checked_at": "2026-12-02T07:40:15+08:00",
+  "checked_at": "2026-12-03T04:40:31+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "37306a6f699962a7dfaf361c54182c1e24eb5dbf6b0f20a1514c20b14ea1949d",
+  "hash": "22ed344255c119f5eaacae8261643f4295b5bc7b78d8f70efb72e270f76a5cdd",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Senior-AI-Solutions-Architect/84402",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84574",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84566",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FSolution-Specialist%2F84566",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -92,6 +95,11 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84438": "2026-11-27",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84438": "2026-11-27",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Senior-AI-Solutions-Architect/84402": "2026-12-01",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402": "2026-12-01"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Senior-AI-Solutions-Architect%2F84402": "2026-12-01",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84574": "2026-12-03",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574": "2026-12-03",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84566": "2026-12-03",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FSolution-Specialist%2F84566": "2026-12-03",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561": "2026-12-03"
   }
 }
