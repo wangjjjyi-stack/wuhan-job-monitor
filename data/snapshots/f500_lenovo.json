@@ -1,15 +1,14 @@
 {
-  "checked_at": "2026-12-03T04:40:31+08:00",
+  "checked_at": "2026-12-04T08:16:31+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "22ed344255c119f5eaacae8261643f4295b5bc7b78d8f70efb72e270f76a5cdd",
+  "hash": "929e138d7cba40d731eeb901178f78ee512d1c75bfbeef4447bcabe334e4575e",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84612",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84612",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84574",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84566",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FSolution-Specialist%2F84566",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -100,6 +99,8 @@
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574": "2026-12-03",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84566": "2026-12-03",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FSolution-Specialist%2F84566": "2026-12-03",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561": "2026-12-03"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561": "2026-12-03",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84612": "2026-12-04",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84612": "2026-12-04"
   }
 }
