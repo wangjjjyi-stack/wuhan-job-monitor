@@ -1,14 +1,15 @@
 {
-  "checked_at": "2026-12-04T08:16:31+08:00",
+  "checked_at": "2026-12-04T21:59:19+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "929e138d7cba40d731eeb901178f78ee512d1c75bfbeef4447bcabe334e4575e",
+  "hash": "8d0fc482d98618e677c527c5c29946c96c15db2776e1b23c71e02caa2447f38d",
   "candidate_urls": [
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84677",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84677",
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84612",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84612",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84574",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F84574"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-OS/84703",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-OS%2F84703",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84671"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -101,6 +102,11 @@
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FSolution-Specialist%2F84566": "2026-12-03",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Solution-Specialist/84561": "2026-12-03",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84612": "2026-12-04",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84612": "2026-12-04"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84612": "2026-12-04",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84677": "2026-12-04",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84677": "2026-12-04",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-OS/84703": "2026-12-04",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-OS%2F84703": "2026-12-04",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84671": "2026-12-04"
   }
 }

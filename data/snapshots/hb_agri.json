@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-04T08:16:31+08:00",
+  "checked_at": "2026-12-04T21:59:19+08:00",
   "final_url": "http://www.hbnyfzjt.com/",
   "title": "湖北农业发展集团",
-  "hash": "47b264f7261479da9c50228faf45514258cc327bda0925e5b80689d3a3fa2839",
+  "hash": "aa0e1407021958cc81a323d727a8a4560c823281a163f22ad9e576dc2e31f6bd",
   "candidate_urls": [
     "http://www.hbnyfzjt.com/cyfz/",
     "http://www.hbnyfzjt.com/cyfz/nfcpjg/",
+    "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261204_182985.shtml",
     "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261203_182935.shtml",
-    "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261202_182867.shtml",
     "http://www.hbcbly.com"
   ],
   "first_seen_by_url": {
@@ -50,6 +50,7 @@
     "http://www.hbnyfzjt.com/xwzx/jtyw/202611/t20261126_182661.shtml": "2026-11-27",
     "http://www.hbnyfzjt.com/xwzx/jtyw/202611/t20261127_182721.shtml": "2026-11-27",
     "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261202_182867.shtml": "2026-12-03",
-    "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261203_182935.shtml": "2026-12-04"
+    "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261203_182935.shtml": "2026-12-04",
+    "http://www.hbnyfzjt.com/xwzx/jtyw/202612/t20261204_182985.shtml": "2026-12-04"
   }
 }
