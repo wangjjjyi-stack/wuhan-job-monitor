@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-04T08:16:31+08:00",
+  "checked_at": "2026-12-05T14:40:05+08:00",
   "final_url": "https://www.hbdsjjt.com/",
   "title": "湖北大数据集团",
-  "hash": "ec08d0f0962576e1ac512d30dab4eb528fd9da61e1b85d912d425eb8929bdf75",
+  "hash": "576041ebae45ca6e67859cf2cab287b7d5a43fcb013d7b752f75bfdcd1a4dd0e",
   "candidate_urls": [
     "https://www.hbdsjjt.com/xwzx/jydt/2126274650524766209.html",
     "https://www.hbdsjjt.com/hxyw/dsjcyyjzxyw/",
     "https://www.hbdsjjt.com/hxyw/cytzyw/",
-    "https://www.hbdsjjt.com/xwzx/mtjj/2126300834352574465.html",
-    "https://hbdsjjt.zhiye.com/"
+    "https://www.hbdsjjt.com/xwzx/jydt/2128761831780667394.html",
+    "https://www.hbdsjjt.com/xwzx/mtjj/2126300834352574465.html"
   ],
   "first_seen_by_url": {
     "https://www.hbdsjjt.com/hxyw/dsjcyyjzxyw/": "2026-09-15",
@@ -21,6 +21,7 @@
     "https://www.hbdsjjt.com/hxyw/sjzykflyyw/": "2026-10-24",
     "https://www.hbdsjjt.com/xwzx/jydt/2117920464997339138.html": "2026-11-05",
     "https://www.hbdsjjt.com/xwzx/jydt/2126274650524766209.html": "2026-11-28",
-    "https://www.hbdsjjt.com/xwzx/mtjj/2126300834352574465.html": "2026-11-28"
+    "https://www.hbdsjjt.com/xwzx/mtjj/2126300834352574465.html": "2026-11-28",
+    "https://www.hbdsjjt.com/xwzx/jydt/2128761831780667394.html": "2026-12-05"
   }
 }
