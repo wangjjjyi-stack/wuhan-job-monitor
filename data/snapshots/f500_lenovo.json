@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-07T04:00:39+08:00",
+  "checked_at": "2026-12-07T14:55:48+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "e12a2a7c9ab9860eac845b129c144a7fc4caabe733c998590bbd9d85ba49d1d6",
+  "hash": "ebba4712602f7ab66708925d4e6f8be9cadaae70975f243743ba7a78d93afceb",
   "candidate_urls": [
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84742",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84742",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84677",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84677",
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Commodity-GSM/84605",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FCommodity-GSM%2F84605",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Expense-Consolidation-FP-A/84752"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Commodity-GSM/84605"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -110,6 +110,8 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/84671": "2026-12-04",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Commodity-GSM/84605": "2026-12-06",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FCommodity-GSM%2F84605": "2026-12-06",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Expense-Consolidation-FP-A/84752": "2026-12-06"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Expense-Consolidation-FP-A/84752": "2026-12-06",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84742": "2026-12-07",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84742": "2026-12-07"
   }
 }

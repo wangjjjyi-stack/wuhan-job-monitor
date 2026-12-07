@@ -1,11 +1,9 @@
 {
-  "checked_at": "2026-12-07T04:00:39+08:00",
+  "checked_at": "2026-12-07T14:55:48+08:00",
   "final_url": "https://hr.foxconn.com.cn/",
-  "title": "FOXCONN招募",
-  "hash": "88017349d3141fc03d11128d545987da1a0d4e54804854ea3fb017d397cc5b05",
-  "candidate_urls": [
-    "https://foxconn.hotjob.cn/"
-  ],
+  "title": "Error",
+  "hash": "0a0f0d2b8337b18037128717ba98b0d0f18102dec35451950b0c8cd3724c11a5",
+  "candidate_urls": [],
   "first_seen_by_url": {
     "https://foxconn.hotjob.cn/": "2026-09-15"
   }
