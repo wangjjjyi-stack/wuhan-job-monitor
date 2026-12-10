@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-09T18:17:02+08:00",
+  "checked_at": "2026-12-10T10:36:23+08:00",
   "final_url": "https://hr.xiaomi.com/website/opportunities.html",
   "title": "探索机会 | 小米招聘",
-  "hash": "1e53fb25bec2538cb25847c00c996e52026159b8f0e329c74f18abda22210070",
+  "hash": "e08735d14e63d7a191d66e11917b292cb773571e5dbad059c6dec4da3d447742",
   "candidate_urls": [
     "https://hr.xiaomi.com/website/campus.html",
     "https://xiaomi.jobs.f.mioffice.cn/index/position/7700937411158133018/detail",
     "https://xiaomi.jobs.f.mioffice.cn/index/position/7674832445691037978/detail",
     "https://hr.xiaomi.com/website/opportunities.html",
-    "https://xiaomi.jobs.f.mioffice.cn/index/position/7706130870567127337/detail",
-    "https://xiaomi.jobs.f.mioffice.cn/index/position/7704516062633445682/detail"
+    "https://xiaomi.jobs.f.mioffice.cn/index/position/7701601647450294569/detail",
+    "https://xiaomi.jobs.f.mioffice.cn/index/position/7698299165835004198/detail"
   ],
   "first_seen_by_url": {
     "https://hr.xiaomi.com/website/campus.html": "2026-09-15",
@@ -28,6 +28,7 @@
     "https://xiaomi.jobs.f.mioffice.cn/index/position/7374976847739863149/detail": "2026-11-13",
     "https://xiaomi.jobs.f.mioffice.cn/index/position/7701601647450294569/detail": "2026-11-13",
     "https://xiaomi.jobs.f.mioffice.cn/index/position/7700937411158133018/detail": "2026-11-17",
-    "https://xiaomi.jobs.f.mioffice.cn/index/position/7674832445691037978/detail": "2026-11-21"
+    "https://xiaomi.jobs.f.mioffice.cn/index/position/7674832445691037978/detail": "2026-11-21",
+    "https://xiaomi.jobs.f.mioffice.cn/index/position/7698299165835004198/detail": "2026-12-10"
   }
 }
