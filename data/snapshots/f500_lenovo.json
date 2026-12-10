@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-10T10:36:23+08:00",
+  "checked_at": "2026-12-11T04:39:19+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "93eb195bb9d372313318a2a9a27dfb12a386e6b606690f077f1d28890dde13c7",
+  "hash": "043747ac690c36af27e24324e8efbc14828d1fd78016b1afaacf1113cb215cf2",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Leader/84863",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Leader%2F84863",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84838",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84838",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84826"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Investment-Agent/84766",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Investment-Agent%2F84766",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen/84897",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F84897",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Leader/84863"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -117,6 +117,10 @@
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Leader%2F84863": "2026-12-09",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84838": "2026-12-09",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84838": "2026-12-09",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84826": "2026-12-09"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84826": "2026-12-09",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI-Investment-Agent/84766": "2026-12-11",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI-Investment-Agent%2F84766": "2026-12-11",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen/84897": "2026-12-11",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F84897": "2026-12-11"
   }
 }
