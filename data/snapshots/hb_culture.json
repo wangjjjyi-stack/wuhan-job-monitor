@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-11T04:39:19+08:00",
+  "checked_at": "2026-12-11T22:07:21+08:00",
   "final_url": "http://www.hbctic.com/",
   "title": "湖北文化旅游集团有限公司",
-  "hash": "43b24d3e59f0de255a2396e7af3c4582ca6a3ad31bf282d5f04cb4cd6b6a4bfe",
+  "hash": "6c42b1835e452cf195b45d9624d7f13cb55197664b8cd4d9d85c0dea348dbf4d",
   "candidate_urls": [
     "http://www.hbctic.com/sy_1/xwzx/gsgg/202611/t20261123_182404.shtml",
     "http://www.hbctic.com/cybj/",
+    "http://www.hbctic.com/sy_1/xwzx/mtgz/202612/t20261210_183157.shtml",
     "http://www.hbctic.com/sy_1/xwzx/gsgg/202610/t20261016_180741.shtml",
-    "http://www.hbctic.com/sy_1/xwzx/jtyw/202612/t20261207_183055.shtml",
-    "http://www.hbctic.com/sy_1/xwzx/czqyxw/202611/t20261127_182719.shtml"
+    "http://www.hbctic.com/sy_1/xwzx/jtyw/202612/t20261207_183055.shtml"
   ],
   "first_seen_by_url": {
     "http://www.hbctic.com/cybj/": "2026-09-15",
@@ -36,6 +36,7 @@
     "http://www.hbctic.com/sy_1/xwzx/czqyxw/202611/t20261124_182457.shtml": "2026-11-24",
     "http://www.hbctic.com/sy_1/xwzx/czqyxw/202611/t20261126_182638.shtml": "2026-11-26",
     "http://www.hbctic.com/sy_1/xwzx/czqyxw/202611/t20261127_182719.shtml": "2026-11-28",
-    "http://www.hbctic.com/sy_1/xwzx/jtyw/202612/t20261207_183055.shtml": "2026-12-08"
+    "http://www.hbctic.com/sy_1/xwzx/jtyw/202612/t20261207_183055.shtml": "2026-12-08",
+    "http://www.hbctic.com/sy_1/xwzx/mtgz/202612/t20261210_183157.shtml": "2026-12-11"
   }
 }
