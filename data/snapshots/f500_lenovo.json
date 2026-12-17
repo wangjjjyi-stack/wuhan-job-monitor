@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-17T13:02:12+08:00",
+  "checked_at": "2026-12-18T01:45:57+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "5dc47a4fb4e4916432accd4ac3c1e852beb3a26b45f42eee0c89625c5c3cc336",
+  "hash": "8843b3f4bc96256b2864b4c459405d1448dd7fe946f04fcefd151d1febf44b4f",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84938",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84938"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/85087",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F85087"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -129,6 +129,8 @@
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84938": "2026-12-14",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84935": "2026-12-14",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F84935": "2026-12-14",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84932": "2026-12-14"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/84932": "2026-12-14",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/AI/85087": "2026-12-18",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FAI%2F85087": "2026-12-18"
   }
 }
