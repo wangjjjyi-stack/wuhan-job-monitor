@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-19T12:23:22+08:00",
+  "checked_at": "2026-12-19T18:31:13+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "690cfcb26fd58f52c1fcbef9d7895757d15dee223906966dbfc17616c2dd2247",
+  "hash": "18a8bf38643961aac2f44f826e7bfb7e033336e2b150e4ba213bd03923e3751e",
   "candidate_urls": [
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen/85159",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F85159",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen/85161",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F85161",
-    "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-PSIRT/85160"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Digital-Transformation-Sr-Manager/85176",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Digital-Transformation-Sr-Manager%2F85176",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Governance-Transformation-Manager/85175",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Governance-Transformation-Manager%2F85175"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -141,6 +141,10 @@
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F85159": "2026-12-19",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen/85161": "2026-12-19",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen%2F85161": "2026-12-19",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-PSIRT/85160": "2026-12-19"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-PSIRT/85160": "2026-12-19",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Digital-Transformation-Sr-Manager/85176": "2026-12-19",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Digital-Transformation-Sr-Manager%2F85176": "2026-12-19",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Governance-Transformation-Manager/85175": "2026-12-19",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Governance-Transformation-Manager%2F85175": "2026-12-19"
   }
 }
