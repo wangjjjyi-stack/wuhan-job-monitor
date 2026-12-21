@@ -1,15 +1,9 @@
 {
-  "checked_at": "2026-12-21T12:37:41+08:00",
+  "checked_at": "2026-12-21T20:43:55+08:00",
   "final_url": "https://www.whgk.com/resources_join.html",
-  "title": "招贤纳士 武汉高科国有控股集团有限公司 武汉高科国有控股集团有限公司",
-  "hash": "fe47c8411cd71c52a56f755bc7ec4589a50e815bcfc815cddabe56d64a295eff",
-  "candidate_urls": [
-    "https://www.whgk.com/business.html",
-    "https://www.whgk.com/business_investment.html",
-    "https://www.whgk.com/business_park.html",
-    "https://www.whgk.com/member_investment.html",
-    "https://www.whgk.com/column_map.html"
-  ],
+  "title": "504 Gateway Time-out",
+  "hash": "de1312d11d1457bed172c3d8145d6ec24fad4c29a1e46ea2876569c00512748c",
+  "candidate_urls": [],
   "first_seen_by_url": {
     "https://www.whgk.com/business.html": "2026-09-15",
     "https://www.whgk.com/business_investment.html": "2026-09-15",

@@ -1,9 +1,13 @@
 {
-  "checked_at": "2026-12-21T12:37:41+08:00",
+  "checked_at": "2026-12-21T20:43:55+08:00",
   "final_url": "https://www.baowugroup.com/home",
   "title": "中国宝武钢铁集团有限公司",
-  "hash": "31df2e474c432962d5860a207bafa78197e7c905deac70b04e5ab8cb0df902e9",
-  "candidate_urls": [],
+  "hash": "bd5c4f1d60b8858ac1e5ff815a77b7043cee4d1121405738933f1bc311ada7ef",
+  "candidate_urls": [
+    "https://www.baowugroup.com/about/management_team",
+    "https://www.baowugroup.com/investor_relations/financial_summary",
+    "https://www.baowugroup.com/social_responsibility/management"
+  ],
   "first_seen_by_url": {
     "https://www.baowugroup.com/about/management_team": "2026-09-16",
     "https://www.baowugroup.com/investor_relations/financial_summary": "2026-09-16",
