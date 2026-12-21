@@ -1,15 +1,10 @@
 {
-  "checked_at": "2026-12-21T00:59:38+08:00",
+  "checked_at": "2026-12-21T12:37:41+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "5d5fc8f9152e80d35d0b58882c325946cabae1933ff9ef563fe1806e9ddcb248",
+  "hash": "de9791493e1bc14a854129dc92485481670e94a367fef452cf84f69f7fc920b6",
   "candidate_urls": [
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Digital-Transformation-Sr-Manager/85176",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Digital-Transformation-Sr-Manager%2F85176",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-Finance-Governance-Transformation-Manager/85175",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-Finance-Governance-Transformation-Manager%2F85175",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Manager-Financial-Governance-and-Digital-Transformation-Projects/84908",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FManager-Financial-Governance-and-Digital-Transformation-Projects%2F84908"
+    "https://talent.lenovo.com.cn/"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
