@@ -1,12 +1,14 @@
 {
-  "checked_at": "2026-12-22T13:55:48+08:00",
+  "checked_at": "2026-12-23T02:54:44+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "cd4fb00e0a3f8a83e28495467f38ed5317e1bc58e2372c76aa9abb71432e53a4",
+  "hash": "3a11998c9b6ac58b376f6f635fb2f668ae8d42f95ed19b7c758c1c99ea9d6b7b",
   "candidate_urls": [
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85185",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85185",
-    "https://talent.lenovo.com.cn/"
+    "https://talent.lenovo.com.cn/",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85196",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85196"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -146,6 +148,8 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Manager-Financial-Governance-and-Digital-Transformation-Projects/84908": "2026-12-20",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FManager-Financial-Governance-and-Digital-Transformation-Projects%2F84908": "2026-12-20",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85185": "2026-12-22",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85185": "2026-12-22"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85185": "2026-12-22",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85196": "2026-12-23",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85196": "2026-12-23"
   }
 }

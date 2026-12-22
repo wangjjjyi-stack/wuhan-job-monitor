@@ -1,1 +1,1 @@
-window.MONITOR_META = {"last_run": "2026-12-22T13:55:48+08:00", "status": "ok", "targets": 65, "discovered_jobs": 56, "changes_this_run": 33, "message": "自动监控已完成"};
+window.MONITOR_META = {"last_run": "2026-12-23T02:54:44+08:00", "status": "ok", "targets": 65, "discovered_jobs": 54, "changes_this_run": 31, "message": "自动监控已完成"};
