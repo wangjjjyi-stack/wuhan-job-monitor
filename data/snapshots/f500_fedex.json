@@ -1,9 +1,11 @@
 {
-  "checked_at": "2026-12-24T02:48:19+08:00",
+  "checked_at": "2026-12-24T13:20:25+08:00",
   "final_url": "https://careers.fedex.com/jobs?search=Finance&location=Wuhan%2C%20Hubei%2C%20China",
   "title": "Search Jobs | FedEx Careers",
-  "hash": "8af58effe74959d841926cafefbb0c3c9b1e1d87826498e4215fcfcc18943374",
-  "candidate_urls": [],
+  "hash": "28802e5f54b39678a1b2aa8c37798791dfdbd44eddd3982428cf915d9daf6185",
+  "candidate_urls": [
+    "https://careers.fedex.com/business-intern-summer-2027-in-moon-township-pennsylvania/job/P25-405426-1"
+  ],
   "first_seen_by_url": {
     "https://careers.fedex.com/quality-audit-lead-analyst/job/85A48053DEBBED549A77B2027BF0E6D4": "2026-10-06",
     "https://careers.fedex.com/sales-intern-summer-2027-seattle-wa/job/P25-384381-1": "2026-10-08",
@@ -19,6 +21,7 @@
     "https://careers.fedex.com/intern-data-science-intern-summer-2027/job/P25-394371-1": "2026-11-06",
     "https://careers.fedex.com/global-security-intern-analytics-summer-2027-memphis-tn/job/P25-394148-1": "2026-11-06",
     "https://careers.fedex.com/global-security-intern-analytics-summer-2027-memphis-tn/job/P25-394153-1": "2026-11-06",
-    "https://careers.fedex.com/intern-business-summer-2027-newark-ca/job/P25-400954-1": "2026-12-02"
+    "https://careers.fedex.com/intern-business-summer-2027-newark-ca/job/P25-400954-1": "2026-12-02",
+    "https://careers.fedex.com/business-intern-summer-2027-in-moon-township-pennsylvania/job/P25-405426-1": "2026-12-24"
   }
 }
