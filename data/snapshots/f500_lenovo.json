@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-24T13:20:25+08:00",
+  "checked_at": "2026-12-25T02:26:36+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "0a206af3f5acc8c3d8cf3c7dc8b70784bf941fa60293fa56338113c5eae84e8f",
+  "hash": "f2abd383a08a0a295fb5d7c86d9113b11da2bd97b50ba22d93e2f9dcb5231761",
   "candidate_urls": [
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85185",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85185",
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85196",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85196"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-AI/85282",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-AI%2F85282",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85267",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85267"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -150,6 +150,10 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85185": "2026-12-22",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85185": "2026-12-22",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85196": "2026-12-23",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85196": "2026-12-23"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85196": "2026-12-23",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-AI/85282": "2026-12-25",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-AI%2F85282": "2026-12-25",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85267": "2026-12-25",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85267": "2026-12-25"
   }
 }
