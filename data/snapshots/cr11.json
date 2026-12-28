@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-28T01:52:49+08:00",
+  "checked_at": "2026-12-29T06:06:56+08:00",
   "final_url": "https://www.cr11g.com.cn/",
   "title": "中铁十一局集团有限公司",
-  "hash": "f2f834957e0c2da8bc8cbf8abc12222d28df251e78f6c53c41acd2bb924f47ee",
+  "hash": "cf7a96c1022c8380f89116dac257ddde4046a6d6b1a2776874543b08c3911ce1",
   "candidate_urls": [
     "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm",
     "https://www.cr11g.com.cn/col/col1941/art/2026/art_83bd7286cd7f42099541f56155972370.html",
-    "https://www.cr11g.com.cn/col/col1941/art/2026/art_99405adc37c0441fa3640f3ed8f905ea.html",
     "https://www.cr11g.com.cn/col/col1942/art/2026/art_f5757bfc5fd345d6bc254430d577c9d3.html",
-    "https://www.cr11g.com.cn/col1947/art/2021/art_1947_3418148.html"
+    "https://www.cr11g.com.cn/col1947/art/2021/art_1947_3418148.html",
+    "https://www.cr11g.com.cn/col1947/art/2020/art_1947_3045460.html"
   ],
   "first_seen_by_url": {
     "https://www.cr11g.com.cn/col/col1941/art/2026/art_b54b078a25304dd0910365e3f77dab03.html": "2026-09-15",
