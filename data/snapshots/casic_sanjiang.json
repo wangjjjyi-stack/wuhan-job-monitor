@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-28T13:17:44+08:00",
+  "final_url": "https://www.casic.com.cn/",
+  "title": "中国航天科工集团有限公司",
+  "hash": "b9bb7facfce6d4a1d8f01aa00bc20562b8b4fedb1d0e79e263dc90b3b43e5f53",
+  "candidate_urls": [
+    "https://www.casic.com.cn/n27219851/index.html",
+    "https://www.casic.com.cn/n12377654/n12378709/index.html",
+    "http://casic.zhiye.com",
+    "https://www.casic.com.cn/n12377419/n12378166/c32074299/content.html",
+    "https://www.casic.com.cn/n12377419/n29944833/c32075222/content.html"
+  ],
+  "first_seen_by_url": {
+    "https://www.casic.com.cn/n27219851/index.html": "2026-12-28",
+    "https://www.casic.com.cn/n12377654/n12378709/index.html": "2026-12-28",
+    "http://casic.zhiye.com": "2026-12-28",
+    "https://www.casic.com.cn/n12377419/n12378166/c32074299/content.html": "2026-12-28",
+    "https://www.casic.com.cn/n12377419/n29944833/c32075222/content.html": "2026-12-28"
+  }
+}
