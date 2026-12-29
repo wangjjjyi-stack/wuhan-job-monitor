@@ -1,14 +1,12 @@
 {
-  "checked_at": "2026-12-29T14:22:36+08:00",
+  "checked_at": "2026-12-30T03:43:32+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
   "title": "职位搜索 | Lenovo",
-  "hash": "a6b4de6a5b462d41922fe2473ae92f5d3840ddf8694fc9cc9deb2a9ed74488e5",
+  "hash": "42b7ba2ef0890d37342105141c0a6cde5ff4ff2c3222000db2c139f33763a85e",
   "candidate_urls": [
     "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-AI/85282",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-AI%2F85282",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85267",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85267"
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85315",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85315"
   ],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
@@ -154,6 +152,8 @@
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-AI/85282": "2026-12-25",
     "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2FParent-Evergreen-AI%2F85282": "2026-12-25",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85267": "2026-12-25",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85267": "2026-12-25"
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85267": "2026-12-25",
+    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85315": "2026-12-30",
+    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85315": "2026-12-30"
   }
 }
