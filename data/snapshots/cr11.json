@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-29T06:06:56+08:00",
+  "checked_at": "2026-12-29T14:22:36+08:00",
   "final_url": "https://www.cr11g.com.cn/",
   "title": "中铁十一局集团有限公司",
-  "hash": "cf7a96c1022c8380f89116dac257ddde4046a6d6b1a2776874543b08c3911ce1",
+  "hash": "e98f408597f8520cf51502f235c59b497f1312f898baae7073ce9de31583e8fe",
   "candidate_urls": [
     "https://www.gov.cn/yaowen/liebiao/202612/content_7088062.htm",
     "https://www.cr11g.com.cn/col/col1941/art/2026/art_83bd7286cd7f42099541f56155972370.html",
+    "https://www.cr11g.com.cn/col/col1942/art/2026/art_be6a1a4239064d7cb94baf08c04f10f7.html",
     "https://www.cr11g.com.cn/col/col1942/art/2026/art_f5757bfc5fd345d6bc254430d577c9d3.html",
-    "https://www.cr11g.com.cn/col1947/art/2021/art_1947_3418148.html",
-    "https://www.cr11g.com.cn/col1947/art/2020/art_1947_3045460.html"
+    "https://www.cr11g.com.cn/col1947/art/2021/art_1947_3418148.html"
   ],
   "first_seen_by_url": {
     "https://www.cr11g.com.cn/col/col1941/art/2026/art_b54b078a25304dd0910365e3f77dab03.html": "2026-09-15",
@@ -43,6 +43,7 @@
     "https://www.cr11g.com.cn/col/col1942/art/2026/art_379bc2e323694a55955aff6cc619b18b.html": "2026-12-14",
     "https://www.cr11g.com.cn/col/col1942/art/2026/art_d79568a66fe24774ab2ad3cc9acfd73e.html": "2026-12-18",
     "https://www.cr11g.com.cn/col/col1941/art/2026/art_83bd7286cd7f42099541f56155972370.html": "2026-12-21",
-    "https://www.cr11g.com.cn/col/col1942/art/2026/art_f5757bfc5fd345d6bc254430d577c9d3.html": "2026-12-28"
+    "https://www.cr11g.com.cn/col/col1942/art/2026/art_f5757bfc5fd345d6bc254430d577c9d3.html": "2026-12-28",
+    "https://www.cr11g.com.cn/col/col1942/art/2026/art_be6a1a4239064d7cb94baf08c04f10f7.html": "2026-12-29"
   }
 }
