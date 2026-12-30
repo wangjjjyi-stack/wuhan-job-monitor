@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-30T13:29:11+08:00",
+  "checked_at": "2026-12-31T03:10:34+08:00",
   "final_url": "https://www.hbdsjjt.com/",
   "title": "湖北大数据集团",
-  "hash": "15e5e54b27af6f9de602a69cb0f999d28a953ac3511a7337f436c5381fc26d01",
+  "hash": "0e18c9b42de2e30c7d37c7aa67b71c4876ebc72899dab93b21bcdbdaa4ba0e97",
   "candidate_urls": [
     "https://www.hbdsjjt.com/hxyw/dsjcyyjzxyw/",
     "https://www.hbdsjjt.com/hxyw/cytzyw/",
-    "https://www.hbdsjjt.com/xwzx/jydt/2128761831780667394.html",
     "https://www.hbdsjjt.com/xwzx/mtjj/2129888870684405761.html",
-    "https://www.hbdsjjt.com/xwzx/mtjj/2126300834352574465.html"
+    "https://hbdsjjt.zhiye.com/",
+    "https://www.hbdsjjt.com/hxyw/sjzykflyyw/"
   ],
   "first_seen_by_url": {
     "https://www.hbdsjjt.com/hxyw/dsjcyyjzxyw/": "2026-09-15",
