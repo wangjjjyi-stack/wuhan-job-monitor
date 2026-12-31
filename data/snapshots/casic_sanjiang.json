@@ -1,20 +1,21 @@
 {
-  "checked_at": "2026-12-31T13:30:34+08:00",
+  "checked_at": "2027-01-01T03:38:14+08:00",
   "final_url": "https://www.casic.com.cn/",
   "title": "中国航天科工集团有限公司",
-  "hash": "4ad2b778a1dd86326baeee254a940494eb7916e4aaf0774431e1809a88ee736c",
+  "hash": "e02f617af06c991681b9a55c9314fc0ad9f955fee8a093ab4f64bf21ae69cdde",
   "candidate_urls": [
+    "https://www.casic.com.cn/n12377419/n12378166/c32083732/content.html",
     "https://www.casic.com.cn/n27219851/index.html",
     "https://www.casic.com.cn/n12377654/n12378709/index.html",
     "http://casic.zhiye.com",
-    "https://www.casic.com.cn/n12377419/n12378166/c32074299/content.html",
-    "https://www.casic.com.cn/n12377419/n29944833/c32075222/content.html"
+    "https://www.casic.com.cn/n12377419/n12378166/c32074299/content.html"
   ],
   "first_seen_by_url": {
     "https://www.casic.com.cn/n27219851/index.html": "2026-12-28",
     "https://www.casic.com.cn/n12377654/n12378709/index.html": "2026-12-28",
     "http://casic.zhiye.com": "2026-12-28",
     "https://www.casic.com.cn/n12377419/n12378166/c32074299/content.html": "2026-12-28",
-    "https://www.casic.com.cn/n12377419/n29944833/c32075222/content.html": "2026-12-28"
+    "https://www.casic.com.cn/n12377419/n29944833/c32075222/content.html": "2026-12-28",
+    "https://www.casic.com.cn/n12377419/n12378166/c32083732/content.html": "2027-01-01"
   }
 }

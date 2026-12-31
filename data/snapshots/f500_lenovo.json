@@ -1,16 +1,9 @@
 {
-  "checked_at": "2026-12-31T13:30:34+08:00",
+  "checked_at": "2027-01-01T03:38:14+08:00",
   "final_url": "https://jobs.lenovo.com/zh_CN/careers/SearchJobsChina",
-  "title": "职位搜索 | Lenovo",
-  "hash": "491474c2aba0c242a1a74d215efb46b32807bf26d18a4b874edb3cedb399f3de",
-  "candidate_urls": [
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85347",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85347",
-    "https://talent.lenovo.com.cn/",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85343",
-    "https://jobs.lenovo.com/_linkedinApiv2?portalUrl=https%3A%2F%2Fjobs.lenovo.com%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fjobs.lenovo.com%2Fzh_CN%2Fcareers%2FJobDetail%2F85343",
-    "https://jobs.lenovo.com/zh_CN/careers/JobDetail/85341"
-  ],
+  "title": "ϋΒΝϊ╜ΞόΡεύ┤λ | Lenovo",
+  "hash": "bb129c36bde6a1e97009a899b3e2bfd28759f3908c87292973def25634a2a888",
+  "candidate_urls": [],
   "first_seen_by_url": {
     "https://talent.lenovo.com.cn/": "2026-09-15",
     "https://jobs.lenovo.com/zh_CN/careers/JobDetail/Parent-Evergreen-AI-Platform-Governance-Agent-Harness/81770": "2026-09-15",
